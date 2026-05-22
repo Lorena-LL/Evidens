@@ -1,0 +1,151 @@
+.latest-inferences {
+  width: 100%;
+  border-radius: 16px;
+  background: rgba(154, 148, 140, 0.25);
+  overflow: hidden;
+}
+
+.latest-inferences__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 40px 26px;
+}
+
+.latest-inferences__title {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.latest-inferences__divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(253, 242, 123, 0.35);
+}
+
+.latest-inferences__row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 4px;
+  padding: 8px 6px;
+}
+
+.latest-inferences__row--yellow {
+  background: rgba(253, 242, 123, 0.2);
+}
+
+.latest-inferences__row--blue {
+  background: rgba(101, 164, 198, 0.2);
+}
+
+.latest-inferences__row-main {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+}
+
+.latest-inferences__date,
+.latest-inferences__version,
+.latest-inferences__filename {
+  margin: 0;
+  color: #ebe6de;
+}
+
+.latest-inferences__date {
+  width: 100px;
+  flex-shrink: 0;
+  color: rgba(235, 230, 222, 0.9);
+  font-size: 14px;
+}
+
+.latest-inferences__version {
+  width: 210px;
+  flex-shrink: 0;
+  font-size: 17px;
+}
+
+.latest-inferences__filename {
+  width: 320px;
+  flex-shrink: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 17px;
+}
+
+.latest-inferences__metrics {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 50px;
+}
+
+.latest-inferences__metric {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.latest-inferences__metric-label {
+  margin: 0;
+  color: rgba(235, 230, 222, 0.9);
+  font-size: 14px;
+}
+
+.latest-inferences__metric-value {
+  margin: 0;
+  color: #ebe6de;
+  font-size: 17px;
+}
+
+@media (max-width: 768px) {
+  .latest-inferences__inner {
+    gap: 8px;
+    padding: 16px;
+  }
+
+  .latest-inferences__title {
+    font-size: 16px;
+  }
+
+  .latest-inferences__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .latest-inferences__row-main {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .latest-inferences__date,
+  .latest-inferences__version,
+  .latest-inferences__filename {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .latest-inferences__metrics {
+    width: 100%;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .latest-inferences__metric {
+    gap: 6px;
+  }
+
+  .latest-inferences__metric-label,
+  .latest-inferences__metric-value {
+    font-size: 12px;
+  }
+}

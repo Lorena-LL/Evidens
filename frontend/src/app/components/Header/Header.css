@@ -1,0 +1,130 @@
+.app-header {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.app-header__left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.app-header__menu-btn {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(101, 164, 198, 0.6);
+  border-radius: 12px;
+  padding: 8px;
+  color: #f2f0eb;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.app-header__menu-btn:hover {
+  background: rgba(101, 164, 198, 0.15);
+}
+
+.app-header__menu-btn--active {
+  background: rgba(101, 164, 198, 0.25);
+}
+
+.app-header__title {
+  margin: 0;
+  color: #b8b8b8;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.app-header__right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.app-header__search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 9999px;
+  background: rgba(101, 164, 198, 0.5);
+  padding: 8px 12px;
+}
+
+.app-header__search-icon {
+  color: rgba(231, 227, 220, 0.8);
+}
+
+.app-header__search-input {
+  width: 256px;
+  border: none;
+  background: transparent;
+  color: rgba(231, 227, 220, 0.8);
+  font-size: 15px;
+  outline: none;
+}
+
+.app-header__search-input::placeholder {
+  color: rgba(231, 227, 220, 0.8);
+}
+
+.app-header__action-btn {
+  border: 2px solid #1f1c19;
+  border-radius: 12px;
+  background: #fdf27b;
+  padding: 12px 24px;
+  color: #1f1c19;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.app-header__action-btn:hover {
+  background: #fce856;
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .app-header__left {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .app-header__menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .app-header__title {
+    font-size: 24px;
+    flex: 1;
+  }
+
+  .app-header__right {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .app-header__search {
+    width: 100%;
+  }
+
+  .app-header__search-input {
+    width: 100%;
+    flex: 1;
+  }
+
+  .app-header__action-btn {
+    width: 100%;
+    padding: 10px;
+  }
+}

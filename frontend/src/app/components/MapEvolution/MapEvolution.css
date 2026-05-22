@@ -1,0 +1,92 @@
+.map-evolution {
+  width: 100%;
+  border-radius: 16px;
+  background: rgba(154, 148, 140, 0.25);
+}
+
+.map-evolution__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 40px 26px;
+}
+
+.map-evolution__title {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.map-evolution__divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(253, 242, 123, 0.35);
+}
+
+.map-evolution__row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.map-evolution__row-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.map-evolution__row-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.map-evolution__version,
+.map-evolution__inference-count,
+.map-evolution__percentage {
+  margin: 0;
+  color: #e7e3dc;
+  font-weight: 500;
+}
+
+.map-evolution__version,
+.map-evolution__percentage {
+  font-size: 16px;
+}
+
+.map-evolution__inference-count {
+  font-size: 14px;
+}
+
+.map-evolution__progress-track {
+  position: relative;
+  height: 10px;
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.map-evolution__progress-track--yellow {
+  background: rgba(253, 242, 123, 0.3);
+}
+
+.map-evolution__progress-track--blue {
+  background: rgba(101, 164, 198, 0.3);
+}
+
+.map-evolution__progress-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  border-radius: 6px;
+}
+
+.map-evolution__progress-fill--yellow {
+  background: #fdf27b;
+}
+
+.map-evolution__progress-fill--blue {
+  background: #65a4c6;
+}

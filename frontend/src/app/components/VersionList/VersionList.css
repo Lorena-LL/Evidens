@@ -1,0 +1,182 @@
+.version-list {
+  width: 100%;
+  overflow: hidden;
+  border: 2px solid rgba(253, 242, 123, 0.65);
+  border-radius: 16px;
+}
+
+.version-list__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 32px;
+}
+
+.version-list__title {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.version-list__divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(253, 242, 123, 0.85);
+}
+
+.version-list__cards {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.version-card {
+  width: 100%;
+  overflow: hidden;
+  border: 2px solid rgba(253, 242, 123, 0.45);
+  border-radius: 16px;
+  background: rgba(154, 148, 140, 0.25);
+}
+
+.version-card__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 32px;
+}
+
+.version-card__header {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+
+.version-card__name {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.version-card__meta {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e7e3dc;
+  font-size: 14px;
+}
+
+.version-card__meta p {
+  margin: 0;
+}
+
+.version-card__divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(253, 242, 123, 0.35);
+}
+
+.version-card__chips {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.version-card__chip {
+  border-radius: 28px;
+  background: rgba(31, 28, 25, 0.5);
+  padding: 4px 10px;
+}
+
+.version-card__chip p {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 17px;
+}
+
+.version-card__stats {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+}
+
+.version-card__stat-box {
+  min-width: 0;
+  flex: 1;
+  border-radius: 10px;
+  background: rgba(31, 28, 25, 0.5);
+  padding: 14px 23px;
+}
+
+.version-card__stat-label {
+  margin: 0 0 10px;
+  color: #e7e3dc;
+  font-size: 14px;
+}
+
+.version-card__stat-value {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 26px;
+}
+
+.version-card__notes {
+  width: 100%;
+  border-radius: 10px;
+  background: rgba(31, 28, 25, 0.5);
+  padding: 12px 11px;
+}
+
+.version-card__notes p {
+  margin: 0;
+  color: #e7e3dc;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .version-list__inner {
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .version-list__title {
+    font-size: 16px;
+  }
+
+  .version-card__inner {
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .version-card__header {
+    flex-wrap: wrap;
+  }
+
+  .version-card__name {
+    font-size: 15px;
+    flex: 1;
+  }
+
+  .version-card__meta {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 8px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .version-card__chips {
+    gap: 6px 12px;
+  }
+
+  .version-card__chip p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,260 @@
+.ivc {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  overflow: visible;
+  border: 2px solid rgba(101, 164, 198, 0.8);
+  border-radius: 16px;
+}
+
+.ivc__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 32px;
+}
+
+.ivc__header {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+}
+
+.ivc__title {
+  margin: 0;
+  flex: 1;
+  color: #e7e3dc;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ivc__icon-btn {
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  padding: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.ivc__icon-btn:hover {
+  background: rgba(101, 164, 198, 0.15);
+}
+
+.ivc__icon {
+  height: 20px;
+  width: 20px;
+  color: #e7e3dc;
+}
+
+.ivc__dropdown-wrap {
+  position: relative;
+  z-index: 100;
+}
+
+.ivc__dropdown {
+  position: absolute;
+  right: 0;
+  top: 32px;
+  z-index: 120;
+  min-width: 180px;
+  border: 1px solid rgba(101, 164, 198, 0.5);
+  border-radius: 6px;
+  background: #2a2623;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.ivc__dropdown-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #e7e3dc;
+  font-size: 15px;
+  text-align: left;
+  padding: 8px 16px;
+  transition: background-color 0.2s ease;
+}
+
+.ivc__dropdown-item:hover {
+  background: rgba(101, 164, 198, 0.2);
+}
+
+.ivc__dropdown-item--active {
+  background: rgba(101, 164, 198, 0.25);
+}
+
+.ivc__divider {
+  height: 1px;
+  width: 100%;
+  background: #65a4c6;
+}
+
+.ivc__table-head,
+.ivc__row {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ivc__table-head {
+  background: rgba(101, 164, 198, 0.4);
+  padding: 8px;
+  color: #e7e3dc;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.ivc__table-head p,
+.ivc__row p {
+  margin: 0;
+}
+
+.ivc__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.ivc__row {
+  color: #e7e3dc;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.ivc__table-head,
+.ivc__row {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr)); /* Changed from 7 to 8 */
+  gap: 8px;
+}
+
+.ivc__ai-btn {
+  border: none;
+  background: rgba(253, 242, 123, 0.1);
+  border-radius: 6px;
+  padding: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ivc__ai-btn:hover:not(:disabled) {
+  background: rgba(253, 242, 123, 0.2);
+}
+
+.ivc__ai-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ivc__ai-icon {
+  width: 16px;
+  height: 16px;
+  color: #fdf27b;
+}
+
+.ivc__ai-analysis {
+  margin-top: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(253, 242, 123, 0.4);
+  background: rgba(255, 255, 255, 0.03);
+  color: #e7e3dc;
+  line-height: 1.6;
+}
+
+.ivc__ai-analysis-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(253, 242, 123, 0.2);
+}
+
+.ivc__ai-analysis-header h4 {
+  margin: 0;
+  flex: 1;
+  color: #fdf27b;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.ivc__ai-close {
+  border: none;
+  background: transparent;
+  color: #e7e3dc;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.ivc__ai-close:hover {
+  opacity: 1;
+}
+
+.ivc__ai-analysis p {
+  margin: 0;
+  font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+  .ivc__inner {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .ivc__title {
+    font-size: 16px;
+  }
+
+  .ivc__table-head,
+  .ivc__row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .ivc__table-head {
+    padding: 6px;
+    font-size: 13px;
+  }
+
+  .ivc__row {
+    font-size: 13px;
+    min-width: 100%;
+  }
+
+  .ivc__rows {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .ivc__dropdown {
+    right: auto;
+    left: 0;
+  }
+
+  ivc__table-head,
+  .ivc__row {
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* Adjust for mobile */
+  }
+  
+  .ivc__ai-analysis-header h4 {
+    font-size: 14px;
+  }
+  
+  .ivc__ai-analysis p {
+    font-size: 13px;
+  }
+}

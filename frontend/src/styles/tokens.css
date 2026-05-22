@@ -1,0 +1,21 @@
+:root {
+  --bg-main: #1f1c19;
+  --bg-page-dark: #161412;
+  --bg-panel: rgba(154, 148, 140, 0.25);
+  --bg-chip: rgba(31, 28, 25, 0.5);
+
+  --text-primary: #e7e3dc;
+  --text-muted: #b8b8b8;
+  --text-dark: #1f1c19;
+
+  --accent-blue: #65a4c6;
+  --accent-blue-soft: rgba(101, 164, 198, 0.2);
+  --accent-yellow: #fdf27b;
+  --accent-yellow-soft: rgba(253, 242, 123, 0.35);
+
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --sidebar-width: 320px;
+  --page-padding: 40px;
+}

@@ -1,0 +1,153 @@
+.presentation-page {
+  position: relative;
+  min-height: 100vh;
+  background: #161412;
+  padding: 48px 40px;
+}
+
+.presentation-page__overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.presentation-page__container {
+  margin: 0 auto;
+  display: flex;
+  min-height: calc(100vh - 6rem);
+  max-width: 1200px;
+  flex-direction: column;
+}
+
+.presentation-page__topbar {
+  margin-bottom: 24px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.presentation-page__menu-button {
+  border: 1px solid rgba(101, 164, 198, 0.6);
+  border-radius: 12px;
+  background: #1f1c19;
+  color: #f2f0eb;
+  padding: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.presentation-page__menu-button:hover {
+  background: #2b2723;
+}
+
+.presentation-page__top-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.presentation-page__auth-btn {
+  border: none;
+  border-radius: 9999px;
+  background: #fdf27b;
+  color: #1f1c19;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 32px;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.presentation-page__auth-btn:hover {
+  background: #fce856;
+}
+
+.presentation-page__content-wrap {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.presentation-page__hero {
+  width: 100%;
+  max-width: 980px;
+  text-align: center;
+}
+
+.presentation-page__brand {
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.presentation-page__title {
+  margin: 0 0 90px;
+  color: #f2f0eb;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  opacity: 60%;
+}
+
+.presentation-page__description {
+  margin: 0 auto;
+  max-width: 850px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+  color: #f2f0eb;
+  font-size: 18px;
+}
+
+.presentation-page__description p {
+  margin: 0;
+}
+
+.presentation-page__credits {
+  padding-top: 12px;
+  color: #65a4c6;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .presentation-page {
+    padding: 24px 16px;
+  }
+
+  .presentation-page__container {
+    min-height: calc(100vh - 3rem);
+  }
+
+  .presentation-page__topbar {
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+
+  .presentation-page__top-actions {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .presentation-page__auth-btn {
+    flex: 1;
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .presentation-page__title {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+
+  .presentation-page__description {
+    font-size: 16px;
+    gap: 12px;
+  }
+
+  .presentation-page__brand {
+    margin-bottom: 32px;
+  }
+}
